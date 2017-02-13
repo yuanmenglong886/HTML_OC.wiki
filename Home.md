@@ -59,3 +59,4 @@
 ### 来达到类似于UIWebView 一样缓存的作用
 
 ### 在该篇文章中 只是原理的概述，具体实现请移步：https://github.com/yuanmenglong886/HTML_OC
+如果文中需要纠正的地方或者讨论的 欢迎发件至 yuanmenglong886@163.com  或者yuanmenglong@58ganji.com
